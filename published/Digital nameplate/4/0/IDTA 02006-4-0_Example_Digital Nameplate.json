@@ -1,0 +1,1022 @@
+{
+  "assetAdministrationShells": [
+    {
+      "idShort": "DigitalNameplateAAS",
+      "id": "https://admin-shell.io/idta/aas/DigitalNameplate/4/0",
+      "assetInformation": {
+        "assetKind": "Type",
+        "globalAssetId": "https://admin-shell.io/idta/asset/DigitalNameplate/4/0",
+        "assetType": "Type",
+        "defaultThumbnail": {
+          "path": "/aasx/files/flowmeter.png",
+          "contentType": "image/png"
+        }
+      },
+      "submodels": [
+        {
+          "type": "ModelReference",
+          "keys": [
+            {
+              "type": "Submodel",
+              "value": "https://admin-shell.io/idta/SubmodelTemplate/DigitalNameplate/4/0"
+            }
+          ]
+        }
+      ],
+      "modelType": "AssetAdministrationShell"
+    }
+  ],
+  "submodels": [
+    {
+      "idShort": "Nameplate",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Nameplate"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Contains the nameplate information attached to the product"
+        }
+      ],
+      "administration": {
+        "version": "4",
+        "revision": "0",
+        "templateId": "https://admin-shell.io/idta-02006-4-0"
+      },
+      "id": "https://admin-shell.io/idta/SubmodelTemplate/DigitalNameplate/4/0",
+      "kind": "Instance",
+      "semanticId": {
+        "type": "ModelReference",
+        "keys": [
+          {
+            "type": "Submodel",
+            "value": "https://admin-shell.io/idta/cds/nameplate/4"
+          }
+        ]
+      },
+      "submodelElements": [
+        {
+          "idShort": "UniqueProductIdentifier",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "unique product identifier"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "unique string of characters for the identification of a product, that also enables a web link to the digital product passport"
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#CBA055#001"
+              }
+            ]
+          },
+          "valueType": "xs:anyURI",
+          "value": "https://www.domain-abc.com/Model-Nr-1234/Serial-Nr-5678",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "ProductBatchOrLotId",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "product batch or lot id"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "unique global identification of a product batch or lot using an uniform resource identifier (URI)"
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#CBA056#001"
+              }
+            ]
+          },
+          "valueType": "xs:anyURI",
+          "value": "https://www.domain-abc.com/Lot-ABC789",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "ProductTypeId",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "product type id"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "unique global identification of a product type using an uniform resource identifier (URI)"
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#CBA057#001"
+              }
+            ]
+          },
+          "valueType": "xs:anyURI",
+          "value": "https://www.domain-abc.com/Type-1234XYZ",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "ManufacturerName",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "manufacturer name"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "designation of the entity, company or organization responsible for the manufacturing of the product"
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#CBA031#001"
+              }
+            ]
+          },
+          "value": [
+            {
+              "language": "en",
+              "text": "Muster AG"
+            }
+          ],
+          "modelType": "MultiLanguageProperty"
+        },
+        {
+          "idShort": "ManufacturerId",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "manufacturer id"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "fully qualified domain name of the manufacturer of a product using a uniform resource identifier (URI)\n\nNOTE: The URI comprises the URL and the URN"
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#CBA032#001"
+              }
+            ]
+          },
+          "valueType": "xs:anyURI",
+          "value": "urn:duns:123456789",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "AddressInformation",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "manufacturer contact information"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "properties providing the manufacturer contact information\n\nNOTE: The manufacturer contact information of the type plate, if defined by regulations."
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#AAS002#002"
+              }
+            ]
+          },
+          "value": [
+            {
+              "idShort": "StreetName",
+              "displayName": [
+                {
+                  "language": "en",
+                  "text": "street name"
+                }
+              ],
+              "description": [
+                {
+                  "language": "en",
+                  "text": "street name of the building where an organization is located"
+                }
+              ],
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "0112//2///61360_7#CBA072#001"
+                  }
+                ]
+              },
+              "value": [
+                {
+                  "language": "en",
+                  "text": "Musterstraße"
+                }
+              ],
+              "modelType": "MultiLanguageProperty"
+            },
+            {
+              "idShort": "StreetNo",
+              "displayName": [
+                {
+                  "language": "en",
+                  "text": "street number"
+                }
+              ],
+              "description": [
+                {
+                  "language": "en",
+                  "text": "identification number of an entrance to a building related to a domain defined by the street as issued by the local authorities\n\nsynonym: house number"
+                }
+              ],
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "0112//2///61360_7#CBA093#001"
+                  }
+                ]
+              },
+              "valueType": "xs:string",
+              "value": "12",
+              "modelType": "Property"
+            },
+            {
+              "idShort": "PostalCode",
+              "displayName": [
+                {
+                  "language": "en",
+                  "text": "ZIP/postal code"
+                }
+              ],
+              "description": [
+                {
+                  "language": "en",
+                  "text": "zip/postal code of the area in which an organization is located"
+                }
+              ],
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "0112//2///61360_7#CBA073#001"
+                  }
+                ]
+              },
+              "valueType": "xs:string",
+              "value": "10719",
+              "modelType": "Property"
+            },
+            {
+              "idShort": "CityName",
+              "displayName": [
+                {
+                  "language": "en",
+                  "text": "city name"
+                }
+              ],
+              "description": [
+                {
+                  "language": "en",
+                  "text": "city or town where the company or organization is located"
+                }
+              ],
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "0112//2///61360_7#CBA076#001"
+                  }
+                ]
+              },
+              "value": [
+                {
+                  "language": "en",
+                  "text": "Musterstadt"
+                }
+              ],
+              "modelType": "MultiLanguageProperty"
+            },
+            {
+              "idShort": "CountryCode",
+              "displayName": [
+                {
+                  "language": "en",
+                  "text": "country code"
+                }
+              ],
+              "description": [
+                {
+                  "language": "en",
+                  "text": "two-letter country code (ISO 3166-1 alpha-2 code)\n\nNOTE: a value list with all country codes is available in IEC CDD, IRDI 0112//2///61360_7#CEA008#001"
+                }
+              ],
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "0112//2///61360_7#CBA015#001"
+                  }
+                ]
+              },
+              "valueType": "xs:string",
+              "value": "DE",
+              "modelType": "Property"
+            }
+          ],
+          "modelType": "SubmodelElementCollection"
+        },
+        {
+          "idShort": "TypeNameOfProduct",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "type name of product"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "first level of a product description hierarchy as defined by the manufacturer, characterizing the article or product based on its usage, operation principle and its fabricated form\n\nsynonym: ManufacturerProductRoot"
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#CBA037#001"
+              }
+            ]
+          },
+          "value": [
+            {
+              "language": "en",
+              "text": "flow meter"
+            }
+          ],
+          "valueId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61987#ABP464#002"
+              }
+            ]
+          },
+          "modelType": "MultiLanguageProperty"
+        },
+        {
+          "idShort": "FamilyNameOfProduct",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "family name of product"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "second level of a product description hierarchy as defined by the manufacturer, classifying the article or product based on a manufacturer-specific nomenclature \n\nsynonym: ManufacturerProductFamily"
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#CBA038#001"
+              }
+            ]
+          },
+          "value": [
+            {
+              "language": "en",
+              "text": "FLM"
+            }
+          ],
+          "modelType": "MultiLanguageProperty"
+        },
+        {
+          "idShort": "ModelNameOfProduct",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "model name of product"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "third level of a product description hierarchy as defined by the manufacturer, being the article or product designation under which the article or product is marketed\n\nNOTE: If there are more or fewer levels in the product description hierarchy, this property is used for the lowest level.\n\nsynonym: ManufacturerProductDesignation"
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#CBA039#001"
+              }
+            ]
+          },
+          "value": [
+            {
+              "language": "en",
+              "text": "FLM90X"
+            }
+          ],
+          "modelType": "MultiLanguageProperty"
+        },
+        {
+          "idShort": "CodeOfProduct",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "code of product"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "combination of numbers and letters used to identify the type of product (product type)\n\nNOTE: CodeOfProduct may complement the property ModelNameOfProduct\n\nExample: Descriptive type code containing the exact specifications of the product"
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#CBA040#001"
+              }
+            ]
+          },
+          "valueType": "xs:string",
+          "value": "FLM90X-12345",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "OrderCodeOfProduct",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "order code of product"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "unique combination of numbers and letters used to configure and order the product instance\n\nsynonym: OrderCodeOfManufacturer, config ID"
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#CBA041#001"
+              }
+            ]
+          },
+          "valueType": "xs:string",
+          "value": "FLM90X12345",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "ArticleNumber",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "article number"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "alphanumeric character sequence identifying a manufactured, non-configurable product\n\nsynonym: ProductArticleNumberOfManufacturer"
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#CBA042#001"
+              }
+            ]
+          },
+          "valueType": "xs:string",
+          "value": "90X12345",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "SerialNumber",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "serial number"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "unique combination of numbers and letters used to identify the instance of a device or entity once it has been manufactured"
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#CBA050#001"
+              }
+            ]
+          },
+          "valueType": "xs:string",
+          "value": "12345678",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "DateOfManufacture",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "date of manufacture"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "date when an item was manufactured\n\nNOTE: The format for date is the lexical representation according to ISO 8601, i.e. \"YYYY-MM-DD\" with optional time zone"
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#CBA051#001"
+              }
+            ]
+          },
+          "valueType": "xs:date",
+          "value": "2022-01-01",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "HardwareVersion",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "hardware version"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "current version of the hardware of the product"
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#CBA047#001"
+              }
+            ]
+          },
+          "valueType": "xs:string",
+          "value": "1.0.0",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "FirmwareVersion",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "firmware version"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "current version of the firmware of the product"
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#CBA048#001"
+              }
+            ]
+          },
+          "valueType": "xs:string",
+          "value": "1.0.0",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "SoftwareVersion",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "software version"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "current version of the software used by the product"
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#CBA046#001"
+              }
+            ]
+          },
+          "valueType": "xs:string",
+          "value": "1.0.0",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "CountryOfOrigin",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "country of origin"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "country where the product was manufactured\n\nNOTE: two-letter country code in accordance with ISO 3166-1 (alpha-2 code) to be used; a value list with all country codes is available in IEC CDD, IRDI 0112//2///61360_7#CEA008#001"
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#CBA034#001"
+              }
+            ]
+          },
+          "valueType": "xs:string",
+          "value": "DE",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "FacilityId",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "facility id"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "unique string of characters for the identification of locations or buildings involved in a product’s value chain or used by actors involved in a product’s value chain\n\nNOTE: Typically, this should be the same identifier as used in the DPP metadata submodel template."
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/idta/cds/facilityId/1/0"
+              }
+            ]
+          },
+          "valueType": "xs:string",
+          "value": "987654321",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "CompanyLogo",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "company logo"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "graphical symbol used to represent a manufacturer, a company, an organisation or a product\n\nNOTE: The use of common image file formats (e.g. JPG, PNG) is recommended."
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#CBA033#001"
+              }
+            ]
+          },
+          "value": "/aasx/files/muster_ag.png",
+          "contentType": "image/png",
+          "modelType": "File"
+        },
+        {
+          "idShort": "Markings",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "markings"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "collection of several markings relevant to the product\n\nNOTE: CE marking is declared as mandatory according to EU Blue Guide"
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "0112//2///61360_7#AAS006#001"
+              }
+            ]
+          },
+          "orderRelevant": false,
+          "typeValueListElement": "SubmodelElementCollection",
+          "value": [
+            {
+              "idShort": "Marking__00__",
+              "displayName": [
+                {
+                  "language": "en",
+                  "text": "marking"
+                }
+              ],
+              "description": [
+                {
+                  "language": "en",
+                  "text": "properties characterizing a marking or a certificate supplied or associated with a device or entity"
+                }
+              ],
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "0112//2///61360_7#AAS009#001"
+                  }
+                ]
+              },
+              "value": [
+                {
+                  "idShort": "TypeOfConformityRegulation",
+                  "displayName": [
+                    {
+                      "language": "en",
+                      "text": "type of conformity regulation or certification"
+                    }
+                  ],
+                  "description": [
+                    {
+                      "language": "en",
+                      "text": "classification of a certificate or approval document according to the regulations against which the conformity of an entity is tested\n\nsynonym: MarkingName"
+                    }
+                  ],
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "0112//2///61360_7#CBA276#001"
+                      }
+                    ]
+                  },
+                  "valueType": "xs:string",
+                  "value": "CE",
+                  "modelType": "Property"
+                },
+                {
+                  "idShort": "IdentifierOfCertificate",
+                  "displayName": [
+                    {
+                      "language": "en",
+                      "text": "identifier of certificate, approval, declaration or license"
+                    }
+                  ],
+                  "description": [
+                    {
+                      "language": "en",
+                      "text": "alphanumeric character sequence identifying a certificate, approval, declaration or license\n\nNOTE: to be entered without spaces \n\nsynonym: DesignationOfCertificateOrApproval"
+                    }
+                  ],
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "0112//2///61360_7#CBA279#001"
+                      }
+                    ]
+                  },
+                  "valueType": "xs:string",
+                  "value": "KAMA99CE1105/128",
+                  "modelType": "Property"
+                },
+                {
+                  "idShort": "CertificateSupplement",
+                  "displayName": [
+                    {
+                      "language": "en",
+                      "text": "designation of supplement to certificate, approval, declaration or license"
+                    }
+                  ],
+                  "description": [
+                    {
+                      "language": "en",
+                      "text": "running number or designation of a supplement/amendment issued to an existing certificate, approval, declaration or license"
+                    }
+                  ],
+                  "semanticId": {
+                    "type": "ModelReference",
+                    "keys": [
+                      {
+                        "type": "ConceptDescription",
+                        "value": "https://admin-shell.io/idta/cds/CertificateSupplement/1"
+                      }
+                    ]
+                  },
+                  "valueType": "xs:string",
+                  "value": "S1",
+                  "modelType": "Property"
+                },
+                {
+                  "idShort": "DateOfIssue",
+                  "displayName": [
+                    {
+                      "language": "en",
+                      "text": "date of issue"
+                    }
+                  ],
+                  "description": [
+                    {
+                      "language": "en",
+                      "text": "date when a document was issued\n\nNOTE 1: The format for date is the lexical representation allowed by ISO 8601, i. e. \"YYYY-MM-DD\" with optional time zone.\n\nNOTE 2: The date of issue is normally the date, when the document becomes valid.\n\nsynonym: IssueDate"
+                    }
+                  ],
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "0112//2///61360_7#CBA284#001"
+                      }
+                    ]
+                  },
+                  "valueType": "xs:date",
+                  "value": "2022-01-15",
+                  "modelType": "Property"
+                },
+                {
+                  "idShort": "EndOfValidity",
+                  "displayName": [
+                    {
+                      "language": "en",
+                      "text": "end of validity"
+                    }
+                  ],
+                  "description": [
+                    {
+                      "language": "en",
+                      "text": "date when a document becomes invalid\n\nNOTE: The format for date is the lexical representation allowed by ISO 8601, i. e. \"YYYY-MM-DD\" with optional time zone.\n\nsynonym: ExpiryDate"
+                    }
+                  ],
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "0112//2///61360_7#CBA286#001"
+                      }
+                    ]
+                  },
+                  "valueType": "xs:date",
+                  "value": "2028-12-18",
+                  "modelType": "Property"
+                },
+                {
+                  "idShort": "MarkingFile",
+                  "displayName": [
+                    {
+                      "language": "en",
+                      "text": "marking file"
+                    }
+                  ],
+                  "description": [
+                    {
+                      "language": "en",
+                      "text": "graphical symbol defined by and indicating conformance to a particular directive, standard or specification"
+                    }
+                  ],
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "0112//2///61360_7#CBA290#001"
+                      }
+                    ]
+                  },
+                  "value": "/aasx/files/CE-logo.png",
+                  "contentType": "image/png",
+                  "modelType": "File"
+                },
+                {
+                  "idShort": "AdditionalMarkingText",
+                  "displayName": [
+                    {
+                      "language": "en",
+                      "text": "additional marking text"
+                    }
+                  ],
+                  "description": [
+                    {
+                      "language": "en",
+                      "text": "additional plain text on a name plate indicating conformance to a particular directive, standard or specification\n\nsynonym: MarkingAdditionalText"
+                    }
+                  ],
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "0112//2///61360_7#CBA292#001"
+                      }
+                    ]
+                  },
+                  "value": [
+                    {
+                      "language": "en",
+                      "text": "0044"
+                    }
+                  ],
+                  "modelType": "MultiLanguageProperty"
+                }
+              ],
+              "modelType": "SubmodelElementCollection"
+            }
+          ],
+          "modelType": "SubmodelElementList"
+        }
+      ],
+      "modelType": "Submodel"
+    }
+  ]
+}
