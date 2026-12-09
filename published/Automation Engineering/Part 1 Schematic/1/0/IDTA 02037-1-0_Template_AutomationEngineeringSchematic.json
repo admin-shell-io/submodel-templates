@@ -1,0 +1,4009 @@
+{
+  "assetAdministrationShells": [
+    {
+      "idShort": "AutomationEngineeringSchematicAAS",
+      "administration": {
+        "version": "1",
+        "revision": "0"
+      },
+      "id": "https://admin-shell.io/idta/aas/AutomationEngineering/Schematic/1/0",
+      "assetInformation": {
+        "assetKind": "Type",
+        "globalAssetId": "https://admin-shell.io/idta/asset/AutomationEngineering/Schematic/1/0"
+      },
+      "submodels": [
+        {
+          "type": "ModelReference",
+          "keys": [
+            {
+              "type": "Submodel",
+              "value": "https://admin-shell.io/idta/SubmodelTemplate/AutomationEngineering/Schematic/1/0"
+            }
+          ]
+        }
+      ],
+      "modelType": "AssetAdministrationShell"
+    }
+  ],
+  "submodels": [
+    {
+      "idShort": "Schematic",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Schematic"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Submodel template for engineering relationship information: device topology and electrical/hydraulic/pneumatic connections. Specification: IDTA-02037-1-0."
+        }
+      ],
+      "administration": {
+        "version": "1",
+        "revision": "0",
+        "templateId": "https://admin-shell.io/idta/SubmodelTemplate/AutomationEngineering/Schematic/1/0"
+      },
+      "id": "https://admin-shell.io/idta/SubmodelTemplate/AutomationEngineering/Schematic/1/0",
+      "kind": "Template",
+      "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+          {
+            "type": "GlobalReference",
+            "value": "https://admin-shell.io/idta/cds/AutomationEngineeringSchematic/1"
+          }
+        ]
+      },
+      "submodelElements": [
+        {
+          "idShort": "GeneralInformation",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "General Information"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "Context metadata: project name, lifecycle phase, authoring tool."
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/idta/cds/GeneralInformation/1"
+              }
+            ]
+          },
+          "qualifiers": [
+            {
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                  }
+                ]
+              },
+              "kind": "TemplateQualifier",
+              "type": "SMT/Cardinality",
+              "valueType": "xs:string",
+              "value": "One"
+            }
+          ],
+          "value": [
+            {
+              "idShort": "Name",
+              "displayName": [
+                {
+                  "language": "en",
+                  "text": "Name"
+                }
+              ],
+              "description": [
+                {
+                  "language": "en",
+                  "text": "Name or designation of the engineering project, system, or installation."
+                }
+              ],
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "https://admin-shell.io/idta/cds/Name/1"
+                  }
+                ]
+              },
+              "qualifiers": [
+                {
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                      }
+                    ]
+                  },
+                  "kind": "TemplateQualifier",
+                  "type": "SMT/Cardinality",
+                  "valueType": "xs:string",
+                  "value": "One"
+                }
+              ],
+              "modelType": "MultiLanguageProperty"
+            },
+            {
+              "idShort": "Status",
+              "displayName": [
+                {
+                  "language": "en",
+                  "text": "Status"
+                }
+              ],
+              "description": [
+                {
+                  "language": "en",
+                  "text": "Current status. Value from valueList of ConceptDescription (see Table_CD_Status)."
+                }
+              ],
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "https://admin-shell.io/idta/cds/Status/1"
+                  }
+                ]
+              },
+              "qualifiers": [
+                {
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                      }
+                    ]
+                  },
+                  "kind": "TemplateQualifier",
+                  "type": "SMT/Cardinality",
+                  "valueType": "xs:string",
+                  "value": "ZeroToOne"
+                }
+              ],
+              "valueType": "xs:string",
+              "modelType": "Property"
+            },
+            {
+              "idShort": "LastModifiedBy",
+              "displayName": [
+                {
+                  "language": "en",
+                  "text": "Last Modified By"
+                }
+              ],
+              "description": [
+                {
+                  "language": "en",
+                  "text": "Person, organisation, or system that last modified this submodel."
+                }
+              ],
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "https://admin-shell.io/idta/cds/LastModifiedBy/1"
+                  }
+                ]
+              },
+              "qualifiers": [
+                {
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                      }
+                    ]
+                  },
+                  "kind": "TemplateQualifier",
+                  "type": "SMT/Cardinality",
+                  "valueType": "xs:string",
+                  "value": "ZeroToOne"
+                }
+              ],
+              "valueType": "xs:string",
+              "modelType": "Property"
+            },
+            {
+              "idShort": "LifecyclePhase",
+              "displayName": [
+                {
+                  "language": "en",
+                  "text": "Lifecycle Phase"
+                }
+              ],
+              "description": [
+                {
+                  "language": "en",
+                  "text": "Current lifecycle phase. Value from valueList of ConceptDescription (see Table_CD_LifecyclePhase)."
+                }
+              ],
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "https://admin-shell.io/idta/cds/LifecyclePhase/1"
+                  }
+                ]
+              },
+              "qualifiers": [
+                {
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                      }
+                    ]
+                  },
+                  "kind": "TemplateQualifier",
+                  "type": "SMT/Cardinality",
+                  "valueType": "xs:string",
+                  "value": "ZeroToOne"
+                }
+              ],
+              "valueType": "xs:string",
+              "modelType": "Property"
+            },
+            {
+              "idShort": "CorrespondingContact",
+              "displayName": [
+                {
+                  "language": "en",
+                  "text": "Corresponding Contact"
+                }
+              ],
+              "description": [
+                {
+                  "language": "en",
+                  "text": "Reference to a ContactInformation SMC (IDTA 02002) in the parent AAS."
+                }
+              ],
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "https://admin-shell.io/idta/cds/CorrespondingContact/1"
+                  }
+                ]
+              },
+              "qualifiers": [
+                {
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                      }
+                    ]
+                  },
+                  "kind": "TemplateQualifier",
+                  "type": "SMT/Cardinality",
+                  "valueType": "xs:string",
+                  "value": "ZeroToOne"
+                }
+              ],
+              "modelType": "ReferenceElement"
+            },
+            {
+              "idShort": "Description",
+              "displayName": [
+                {
+                  "language": "en",
+                  "text": "Description"
+                }
+              ],
+              "description": [
+                {
+                  "language": "en",
+                  "text": "Textual description: scope, purpose, or special considerations."
+                }
+              ],
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "https://admin-shell.io/idta/cds/Description/1"
+                  }
+                ]
+              },
+              "qualifiers": [
+                {
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                      }
+                    ]
+                  },
+                  "kind": "TemplateQualifier",
+                  "type": "SMT/Cardinality",
+                  "valueType": "xs:string",
+                  "value": "ZeroToOne"
+                }
+              ],
+              "modelType": "MultiLanguageProperty"
+            },
+            {
+              "idShort": "AuthoringToolName",
+              "displayName": [
+                {
+                  "language": "en",
+                  "text": "Authoring Tool Name"
+                }
+              ],
+              "description": [
+                {
+                  "language": "en",
+                  "text": "Name of the engineering tool that created this information."
+                }
+              ],
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "https://admin-shell.io/idta/cds/AuthoringToolName/1"
+                  }
+                ]
+              },
+              "qualifiers": [
+                {
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                      }
+                    ]
+                  },
+                  "kind": "TemplateQualifier",
+                  "type": "SMT/Cardinality",
+                  "valueType": "xs:string",
+                  "value": "ZeroToOne"
+                }
+              ],
+              "valueType": "xs:string",
+              "modelType": "Property"
+            },
+            {
+              "idShort": "AuthoringToolVersion",
+              "displayName": [
+                {
+                  "language": "en",
+                  "text": "Authoring Tool Version"
+                }
+              ],
+              "description": [
+                {
+                  "language": "en",
+                  "text": "Version number of the authoring tool."
+                }
+              ],
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "https://admin-shell.io/idta/cds/AuthoringToolVersion/1"
+                  }
+                ]
+              },
+              "qualifiers": [
+                {
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                      }
+                    ]
+                  },
+                  "kind": "TemplateQualifier",
+                  "type": "SMT/Cardinality",
+                  "valueType": "xs:string",
+                  "value": "ZeroToOne"
+                }
+              ],
+              "valueType": "xs:string",
+              "modelType": "Property"
+            },
+            {
+              "idShort": "AuthoringToolManufacturer",
+              "displayName": [
+                {
+                  "language": "en",
+                  "text": "Authoring Tool Manufacturer"
+                }
+              ],
+              "description": [
+                {
+                  "language": "en",
+                  "text": "Manufacturer of the authoring tool."
+                }
+              ],
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "https://admin-shell.io/idta/cds/AuthoringToolManufacturer/1"
+                  }
+                ]
+              },
+              "qualifiers": [
+                {
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                      }
+                    ]
+                  },
+                  "kind": "TemplateQualifier",
+                  "type": "SMT/Cardinality",
+                  "valueType": "xs:string",
+                  "value": "ZeroToOne"
+                }
+              ],
+              "valueType": "xs:string",
+              "modelType": "Property"
+            }
+          ],
+          "modelType": "SubmodelElementCollection"
+        },
+        {
+          "idShort": "Devices",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "Devices"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "Collection of devices represented as SelfManagedEntity elements."
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/idta/cds/Devices/1"
+              }
+            ]
+          },
+          "qualifiers": [
+            {
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                  }
+                ]
+              },
+              "kind": "TemplateQualifier",
+              "type": "SMT/Cardinality",
+              "valueType": "xs:string",
+              "value": "ZeroToOne"
+            }
+          ],
+          "value": [
+            {
+              "idShort": "Device00",
+              "displayName": [
+                {
+                  "language": "en",
+                  "text": "Device 00"
+                }
+              ],
+              "description": [
+                {
+                  "language": "en",
+                  "text": "SelfManagedEntity. globalAssetId references a distributed AAS with Technical Data (IDTA 02003)."
+                }
+              ],
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "https://admin-shell.io/idta/cds/Device/1"
+                  }
+                ]
+              },
+              "qualifiers": [
+                {
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                      }
+                    ]
+                  },
+                  "kind": "TemplateQualifier",
+                  "type": "SMT/Cardinality",
+                  "valueType": "xs:string",
+                  "value": "ZeroToMany"
+                }
+              ],
+              "statements": [
+                {
+                  "idShort": "ReferenceDesignation",
+                  "displayName": [
+                    {
+                      "language": "en",
+                      "text": "Reference Designation"
+                    }
+                  ],
+                  "description": [
+                    {
+                      "language": "en",
+                      "text": "Reference designation for the device. Identifier is the composed string; DesignationSystem names the system and provides aspect links."
+                    }
+                  ],
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/ReferenceDesignation/1"
+                      }
+                    ]
+                  },
+                  "qualifiers": [
+                    {
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                          }
+                        ]
+                      },
+                      "kind": "TemplateQualifier",
+                      "type": "SMT/Cardinality",
+                      "valueType": "xs:string",
+                      "value": "ZeroToOne"
+                    }
+                  ],
+                  "value": [
+                    {
+                      "idShort": "Identifier",
+                      "displayName": [
+                        {
+                          "language": "en",
+                          "text": "Identifier"
+                        }
+                      ],
+                      "description": [
+                        {
+                          "language": "en",
+                          "text": "Composed designation string, e.g. -MA2 (product) or =FK1+OK1 (combined)."
+                        }
+                      ],
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/idta/cds/ReferenceDesignationIdentifier/1"
+                          }
+                        ]
+                      },
+                      "qualifiers": [
+                        {
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                              }
+                            ]
+                          },
+                          "kind": "TemplateQualifier",
+                          "type": "SMT/Cardinality",
+                          "valueType": "xs:string",
+                          "value": "ZeroToOne"
+                        }
+                      ],
+                      "valueType": "xs:string",
+                      "modelType": "Property"
+                    },
+                    {
+                      "idShort": "DesignationSystem",
+                      "displayName": [
+                        {
+                          "language": "en",
+                          "text": "Designation System"
+                        }
+                      ],
+                      "description": [
+                        {
+                          "language": "en",
+                          "text": "IEC 81346 designation system. System is fixed to IEC81346; aspect Refs link to IDTA 02011-1 nodes."
+                        }
+                      ],
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/idta/cds/IEC81346DesignationSystem/1"
+                          }
+                        ]
+                      },
+                      "qualifiers": [
+                        {
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                              }
+                            ]
+                          },
+                          "kind": "TemplateQualifier",
+                          "type": "SMT/Cardinality",
+                          "valueType": "xs:string",
+                          "value": "One"
+                        }
+                      ],
+                      "value": [
+                        {
+                          "idShort": "System",
+                          "displayName": [
+                            {
+                              "language": "en",
+                              "text": "System"
+                            }
+                          ],
+                          "description": [
+                            {
+                              "language": "en",
+                              "text": "Fixed value: IEC81346."
+                            }
+                          ],
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/idta/cds/DesignationSystemName/1"
+                              }
+                            ]
+                          },
+                          "qualifiers": [
+                            {
+                              "semanticId": {
+                                "type": "ExternalReference",
+                                "keys": [
+                                  {
+                                    "type": "GlobalReference",
+                                    "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                                  }
+                                ]
+                              },
+                              "kind": "TemplateQualifier",
+                              "type": "SMT/Cardinality",
+                              "valueType": "xs:string",
+                              "value": "One"
+                            }
+                          ],
+                          "valueType": "xs:string",
+                          "value": "IEC81346",
+                          "modelType": "Property"
+                        },
+                        {
+                          "idShort": "FunctionAspect",
+                          "displayName": [
+                            {
+                              "language": "en",
+                              "text": "Function Aspect"
+                            }
+                          ],
+                          "description": [
+                            {
+                              "language": "en",
+                              "text": "Function aspect leaf node (=) in the IEC 81346 hierarchy (IDTA 02011-1)."
+                            }
+                          ],
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/idta/cds/FunctionAspect/1"
+                              }
+                            ]
+                          },
+                          "qualifiers": [
+                            {
+                              "semanticId": {
+                                "type": "ExternalReference",
+                                "keys": [
+                                  {
+                                    "type": "GlobalReference",
+                                    "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                                  }
+                                ]
+                              },
+                              "kind": "TemplateQualifier",
+                              "type": "SMT/Cardinality",
+                              "valueType": "xs:string",
+                              "value": "ZeroToOne"
+                            }
+                          ],
+                          "modelType": "ReferenceElement"
+                        },
+                        {
+                          "idShort": "ProductAspect",
+                          "displayName": [
+                            {
+                              "language": "en",
+                              "text": "Product Aspect"
+                            }
+                          ],
+                          "description": [
+                            {
+                              "language": "en",
+                              "text": "Product aspect leaf node (-) in the IEC 81346 hierarchy (IDTA 02011-1)."
+                            }
+                          ],
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/idta/cds/ProductAspect/1"
+                              }
+                            ]
+                          },
+                          "qualifiers": [
+                            {
+                              "semanticId": {
+                                "type": "ExternalReference",
+                                "keys": [
+                                  {
+                                    "type": "GlobalReference",
+                                    "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                                  }
+                                ]
+                              },
+                              "kind": "TemplateQualifier",
+                              "type": "SMT/Cardinality",
+                              "valueType": "xs:string",
+                              "value": "ZeroToOne"
+                            }
+                          ],
+                          "modelType": "ReferenceElement"
+                        },
+                        {
+                          "idShort": "LocationAspect",
+                          "displayName": [
+                            {
+                              "language": "en",
+                              "text": "Location Aspect"
+                            }
+                          ],
+                          "description": [
+                            {
+                              "language": "en",
+                              "text": "Location aspect leaf node (+) in the IEC 81346 hierarchy (IDTA 02011-1)."
+                            }
+                          ],
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/idta/cds/LocationAspect/1"
+                              }
+                            ]
+                          },
+                          "qualifiers": [
+                            {
+                              "semanticId": {
+                                "type": "ExternalReference",
+                                "keys": [
+                                  {
+                                    "type": "GlobalReference",
+                                    "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                                  }
+                                ]
+                              },
+                              "kind": "TemplateQualifier",
+                              "type": "SMT/Cardinality",
+                              "valueType": "xs:string",
+                              "value": "ZeroToOne"
+                            }
+                          ],
+                          "modelType": "ReferenceElement"
+                        },
+                        {
+                          "idShort": "TypeAspect",
+                          "displayName": [
+                            {
+                              "language": "en",
+                              "text": "Type Aspect"
+                            }
+                          ],
+                          "description": [
+                            {
+                              "language": "en",
+                              "text": "Type aspect leaf node in the IEC 81346 hierarchy (IDTA 02011-1)."
+                            }
+                          ],
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/idta/cds/TypeAspect/1"
+                              }
+                            ]
+                          },
+                          "qualifiers": [
+                            {
+                              "semanticId": {
+                                "type": "ExternalReference",
+                                "keys": [
+                                  {
+                                    "type": "GlobalReference",
+                                    "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                                  }
+                                ]
+                              },
+                              "kind": "TemplateQualifier",
+                              "type": "SMT/Cardinality",
+                              "valueType": "xs:string",
+                              "value": "ZeroToOne"
+                            }
+                          ],
+                          "modelType": "ReferenceElement"
+                        },
+                        {
+                          "idShort": "OtherAspect",
+                          "displayName": [
+                            {
+                              "language": "en",
+                              "text": "Other Aspect"
+                            }
+                          ],
+                          "description": [
+                            {
+                              "language": "en",
+                              "text": "Additional aspect leaf node not covered by the named aspects above."
+                            }
+                          ],
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/idta/cds/OtherAspect/1"
+                              }
+                            ]
+                          },
+                          "qualifiers": [
+                            {
+                              "semanticId": {
+                                "type": "ExternalReference",
+                                "keys": [
+                                  {
+                                    "type": "GlobalReference",
+                                    "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                                  }
+                                ]
+                              },
+                              "kind": "TemplateQualifier",
+                              "type": "SMT/Cardinality",
+                              "valueType": "xs:string",
+                              "value": "ZeroToOne"
+                            }
+                          ],
+                          "modelType": "ReferenceElement"
+                        }
+                      ],
+                      "modelType": "SubmodelElementCollection"
+                    }
+                  ],
+                  "modelType": "SubmodelElementCollection"
+                },
+                {
+                  "idShort": "FulfilledBy",
+                  "displayName": [
+                    {
+                      "language": "en",
+                      "text": "Fulfilled By"
+                    }
+                  ],
+                  "description": [
+                    {
+                      "language": "en",
+                      "text": "References linking the device to fulfilling part(s) and component(s) AAS."
+                    }
+                  ],
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/FulfilledBy/1"
+                      }
+                    ]
+                  },
+                  "qualifiers": [
+                    {
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                          }
+                        ]
+                      },
+                      "kind": "TemplateQualifier",
+                      "type": "SMT/Cardinality",
+                      "valueType": "xs:string",
+                      "value": "ZeroToMany"
+                    }
+                  ],
+                  "value": [
+                    {
+                      "idShort": "TypeReference",
+                      "displayName": [
+                        {
+                          "language": "en",
+                          "text": "Type Reference"
+                        }
+                      ],
+                      "description": [
+                        {
+                          "language": "en",
+                          "text": "Reference to the part AAS (AssetKind=Type — catalog product)."
+                        }
+                      ],
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/idta/cds/TypeReference/1"
+                          }
+                        ]
+                      },
+                      "qualifiers": [
+                        {
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                              }
+                            ]
+                          },
+                          "kind": "TemplateQualifier",
+                          "type": "SMT/Cardinality",
+                          "valueType": "xs:string",
+                          "value": "One"
+                        }
+                      ],
+                      "modelType": "ReferenceElement"
+                    },
+                    {
+                      "idShort": "InstanceReference",
+                      "displayName": [
+                        {
+                          "language": "en",
+                          "text": "Instance Reference"
+                        }
+                      ],
+                      "description": [
+                        {
+                          "language": "en",
+                          "text": "Reference to the component AAS (AssetKind=Instance — as-built)."
+                        }
+                      ],
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/idta/cds/InstanceReference/1"
+                          }
+                        ]
+                      },
+                      "qualifiers": [
+                        {
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                              }
+                            ]
+                          },
+                          "kind": "TemplateQualifier",
+                          "type": "SMT/Cardinality",
+                          "valueType": "xs:string",
+                          "value": "ZeroToOne"
+                        }
+                      ],
+                      "modelType": "ReferenceElement"
+                    },
+                    {
+                      "idShort": "FrameReference",
+                      "displayName": [
+                        {
+                          "language": "en",
+                          "text": "Frame Reference"
+                        }
+                      ],
+                      "description": [
+                        {
+                          "language": "en",
+                          "text": "Reference to the FrameNode defining the part's spatial position."
+                        }
+                      ],
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/idta/cds/FrameReference/1"
+                          }
+                        ]
+                      },
+                      "qualifiers": [
+                        {
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                              }
+                            ]
+                          },
+                          "kind": "TemplateQualifier",
+                          "type": "SMT/Cardinality",
+                          "valueType": "xs:string",
+                          "value": "ZeroToOne"
+                        }
+                      ],
+                      "modelType": "ReferenceElement"
+                    },
+                    {
+                      "idShort": "FunctionRelation",
+                      "displayName": [
+                        {
+                          "language": "en",
+                          "text": "Function Relation"
+                        }
+                      ],
+                      "description": [
+                        {
+                          "language": "en",
+                          "text": "Maps a required function of the device (function symbol, ECLASS AAZ509, in its Technical Data) onto the fulfilling function symbol of the Part. first -> device function symbol; second -> Part function symbol."
+                        }
+                      ],
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/idta/cds/FunctionRelation/1"
+                          }
+                        ]
+                      },
+                      "qualifiers": [
+                        {
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                              }
+                            ]
+                          },
+                          "kind": "TemplateQualifier",
+                          "type": "SMT/Cardinality",
+                          "valueType": "xs:string",
+                          "value": "ZeroToMany"
+                        }
+                      ],
+                      "modelType": "RelationshipElement"
+                    },
+                    {
+                      "idShort": "ConnectorRelation",
+                      "displayName": [
+                        {
+                          "language": "en",
+                          "text": "Connector Relation"
+                        }
+                      ],
+                      "description": [
+                        {
+                          "language": "en",
+                          "text": "Maps a physical connection point of the device (Connector identification, ECLASS AAN337, in its Technical Data) onto the corresponding connection point of the Part. first -> device connection point; second -> Part connection point."
+                        }
+                      ],
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/idta/cds/ConnectorRelation/1"
+                          }
+                        ]
+                      },
+                      "qualifiers": [
+                        {
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                              }
+                            ]
+                          },
+                          "kind": "TemplateQualifier",
+                          "type": "SMT/Cardinality",
+                          "valueType": "xs:string",
+                          "value": "ZeroToMany"
+                        }
+                      ],
+                      "modelType": "RelationshipElement"
+                    }
+                  ],
+                  "modelType": "SubmodelElementCollection"
+                }
+              ],
+              "entityType": "SelfManagedEntity",
+              "globalAssetId": "https://example.com/ids/asset/Device",
+              "modelType": "Entity"
+            }
+          ],
+          "modelType": "SubmodelElementCollection"
+        },
+        {
+          "idShort": "Connections",
+          "displayName": [
+            {
+              "language": "en",
+              "text": "Connections"
+            }
+          ],
+          "description": [
+            {
+              "language": "en",
+              "text": "Collection of connections. LevelOfDetail governs endpoint resolution depth."
+            }
+          ],
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/idta/cds/Connections/1"
+              }
+            ]
+          },
+          "qualifiers": [
+            {
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                  }
+                ]
+              },
+              "kind": "TemplateQualifier",
+              "type": "SMT/Cardinality",
+              "valueType": "xs:string",
+              "value": "ZeroToOne"
+            }
+          ],
+          "value": [
+            {
+              "idShort": "Connection00",
+              "displayName": [
+                {
+                  "language": "en",
+                  "text": "Connection 00"
+                }
+              ],
+              "description": [
+                {
+                  "language": "en",
+                  "text": "SelfManagedEntity. globalAssetId references a distributed AAS for connection media specifications."
+                }
+              ],
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "https://admin-shell.io/idta/cds/Connection/1"
+                  }
+                ]
+              },
+              "qualifiers": [
+                {
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                      }
+                    ]
+                  },
+                  "kind": "TemplateQualifier",
+                  "type": "SMT/Cardinality",
+                  "valueType": "xs:string",
+                  "value": "ZeroToMany"
+                }
+              ],
+              "statements": [
+                {
+                  "idShort": "LevelOfDetail",
+                  "displayName": [
+                    {
+                      "language": "en",
+                      "text": "Level Of Detail"
+                    }
+                  ],
+                  "description": [
+                    {
+                      "language": "en",
+                      "text": "Connection concept: 0=Device-to-Device, 1=Plug-to-Socket, 2=Point-to-Point. Adopted from IDTA 02011 Section 1.6.1."
+                    }
+                  ],
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/LevelOfDetail/1"
+                      }
+                    ]
+                  },
+                  "qualifiers": [
+                    {
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                          }
+                        ]
+                      },
+                      "kind": "TemplateQualifier",
+                      "type": "SMT/Cardinality",
+                      "valueType": "xs:string",
+                      "value": "One"
+                    }
+                  ],
+                  "valueType": "xs:string",
+                  "modelType": "Property"
+                },
+                {
+                  "idShort": "Endpoint00",
+                  "displayName": [
+                    {
+                      "language": "en",
+                      "text": "Endpoint 00"
+                    }
+                  ],
+                  "description": [
+                    {
+                      "language": "en",
+                      "text": "One endpoint of a Connection. DeviceRef identifies the device; DeviceConnectorRef identifies the device terminal; MediaConnectorRef identifies the connection medium's endpoint at this junction."
+                    }
+                  ],
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/Endpoint/1"
+                      }
+                    ]
+                  },
+                  "qualifiers": [
+                    {
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                          }
+                        ]
+                      },
+                      "kind": "TemplateQualifier",
+                      "type": "SMT/Cardinality",
+                      "valueType": "xs:string",
+                      "value": "One"
+                    }
+                  ],
+                  "value": [
+                    {
+                      "idShort": "DeviceRef",
+                      "displayName": [
+                        {
+                          "language": "en",
+                          "text": "Device Ref"
+                        }
+                      ],
+                      "description": [
+                        {
+                          "language": "en",
+                          "text": "Reference to the Device entity in the Devices collection owning this endpoint."
+                        }
+                      ],
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/idta/cds/DeviceRef/1"
+                          }
+                        ]
+                      },
+                      "qualifiers": [
+                        {
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                              }
+                            ]
+                          },
+                          "kind": "TemplateQualifier",
+                          "type": "SMT/Cardinality",
+                          "valueType": "xs:string",
+                          "value": "One"
+                        }
+                      ],
+                      "modelType": "ReferenceElement"
+                    },
+                    {
+                      "idShort": "DeviceConnectorRef",
+                      "displayName": [
+                        {
+                          "language": "en",
+                          "text": "Device Connector Ref"
+                        }
+                      ],
+                      "description": [
+                        {
+                          "language": "en",
+                          "text": "Reference to the terminal or connector on the target device's Technical Data. Absent at LevelOfDetail=0."
+                        }
+                      ],
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/idta/cds/DeviceConnectorRef/1"
+                          }
+                        ]
+                      },
+                      "qualifiers": [
+                        {
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                              }
+                            ]
+                          },
+                          "kind": "TemplateQualifier",
+                          "type": "SMT/Cardinality",
+                          "valueType": "xs:string",
+                          "value": "ZeroToOne"
+                        }
+                      ],
+                      "modelType": "ReferenceElement"
+                    },
+                    {
+                      "idShort": "MediaConnectorRef",
+                      "displayName": [
+                        {
+                          "language": "en",
+                          "text": "Media Connector Ref"
+                        }
+                      ],
+                      "description": [
+                        {
+                          "language": "en",
+                          "text": "Reference to the wire endpoint SMC in the connection medium's Technical Data that physically connects at this junction. Absent at LevelOfDetail=0."
+                        }
+                      ],
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/idta/cds/MediaConnectorRef/1"
+                          }
+                        ]
+                      },
+                      "qualifiers": [
+                        {
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                              }
+                            ]
+                          },
+                          "kind": "TemplateQualifier",
+                          "type": "SMT/Cardinality",
+                          "valueType": "xs:string",
+                          "value": "ZeroToOne"
+                        }
+                      ],
+                      "modelType": "ReferenceElement"
+                    }
+                  ],
+                  "modelType": "SubmodelElementCollection"
+                },
+                {
+                  "idShort": "Endpoint01",
+                  "displayName": [
+                    {
+                      "language": "en",
+                      "text": "Endpoint 01"
+                    }
+                  ],
+                  "description": [
+                    {
+                      "language": "en",
+                      "text": "One endpoint of a Connection. DeviceRef identifies the device; DeviceConnectorRef identifies the device terminal; MediaConnectorRef identifies the connection medium's endpoint at this junction."
+                    }
+                  ],
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/Endpoint/1"
+                      }
+                    ]
+                  },
+                  "qualifiers": [
+                    {
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                          }
+                        ]
+                      },
+                      "kind": "TemplateQualifier",
+                      "type": "SMT/Cardinality",
+                      "valueType": "xs:string",
+                      "value": "One"
+                    }
+                  ],
+                  "value": [
+                    {
+                      "idShort": "DeviceRef",
+                      "displayName": [
+                        {
+                          "language": "en",
+                          "text": "Device Ref"
+                        }
+                      ],
+                      "description": [
+                        {
+                          "language": "en",
+                          "text": "Reference to the Device entity in the Devices collection owning this endpoint."
+                        }
+                      ],
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/idta/cds/DeviceRef/1"
+                          }
+                        ]
+                      },
+                      "qualifiers": [
+                        {
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                              }
+                            ]
+                          },
+                          "kind": "TemplateQualifier",
+                          "type": "SMT/Cardinality",
+                          "valueType": "xs:string",
+                          "value": "One"
+                        }
+                      ],
+                      "modelType": "ReferenceElement"
+                    },
+                    {
+                      "idShort": "DeviceConnectorRef",
+                      "displayName": [
+                        {
+                          "language": "en",
+                          "text": "Device Connector Ref"
+                        }
+                      ],
+                      "description": [
+                        {
+                          "language": "en",
+                          "text": "Reference to the terminal or connector on the target device's Technical Data. Absent at LevelOfDetail=0."
+                        }
+                      ],
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/idta/cds/DeviceConnectorRef/1"
+                          }
+                        ]
+                      },
+                      "qualifiers": [
+                        {
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                              }
+                            ]
+                          },
+                          "kind": "TemplateQualifier",
+                          "type": "SMT/Cardinality",
+                          "valueType": "xs:string",
+                          "value": "ZeroToOne"
+                        }
+                      ],
+                      "modelType": "ReferenceElement"
+                    },
+                    {
+                      "idShort": "MediaConnectorRef",
+                      "displayName": [
+                        {
+                          "language": "en",
+                          "text": "Media Connector Ref"
+                        }
+                      ],
+                      "description": [
+                        {
+                          "language": "en",
+                          "text": "Reference to the wire endpoint SMC in the connection medium's Technical Data that physically connects at this junction. Absent at LevelOfDetail=0."
+                        }
+                      ],
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/idta/cds/MediaConnectorRef/1"
+                          }
+                        ]
+                      },
+                      "qualifiers": [
+                        {
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                              }
+                            ]
+                          },
+                          "kind": "TemplateQualifier",
+                          "type": "SMT/Cardinality",
+                          "valueType": "xs:string",
+                          "value": "ZeroToOne"
+                        }
+                      ],
+                      "modelType": "ReferenceElement"
+                    }
+                  ],
+                  "modelType": "SubmodelElementCollection"
+                },
+                {
+                  "idShort": "Identifier",
+                  "displayName": [
+                    {
+                      "language": "en",
+                      "text": "Identifier"
+                    }
+                  ],
+                  "description": [
+                    {
+                      "language": "en",
+                      "text": "Wire label as assigned by the authoring tool."
+                    }
+                  ],
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/ConnectionIdentifier/1"
+                      }
+                    ]
+                  },
+                  "qualifiers": [
+                    {
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                          }
+                        ]
+                      },
+                      "kind": "TemplateQualifier",
+                      "type": "SMT/Cardinality",
+                      "valueType": "xs:string",
+                      "value": "ZeroToOne"
+                    }
+                  ],
+                  "valueType": "xs:string",
+                  "modelType": "Property"
+                },
+                {
+                  "idShort": "TypeOfConnection",
+                  "displayName": [
+                    {
+                      "language": "en",
+                      "text": "Type Of Connection"
+                    }
+                  ],
+                  "description": [
+                    {
+                      "language": "en",
+                      "text": "Type of connection medium. Free string until experimental validation confirms useful types; common values: SingleWire, BusBar, FibreOptic, Hydraulic, Pneumatic, Data."
+                    }
+                  ],
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/TypeOfConnection/1"
+                      }
+                    ]
+                  },
+                  "qualifiers": [
+                    {
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                          }
+                        ]
+                      },
+                      "kind": "TemplateQualifier",
+                      "type": "SMT/Cardinality",
+                      "valueType": "xs:string",
+                      "value": "ZeroToOne"
+                    }
+                  ],
+                  "valueType": "xs:string",
+                  "modelType": "Property"
+                },
+                {
+                  "idShort": "FulfilledBy",
+                  "displayName": [
+                    {
+                      "language": "en",
+                      "text": "Fulfilled By"
+                    }
+                  ],
+                  "description": [
+                    {
+                      "language": "en",
+                      "text": "Reference to the connection medium part (wire/cable Type) and instance."
+                    }
+                  ],
+                  "semanticId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/FulfilledBy/1"
+                      }
+                    ]
+                  },
+                  "qualifiers": [
+                    {
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                          }
+                        ]
+                      },
+                      "kind": "TemplateQualifier",
+                      "type": "SMT/Cardinality",
+                      "valueType": "xs:string",
+                      "value": "ZeroToOne"
+                    }
+                  ],
+                  "value": [
+                    {
+                      "idShort": "TypeReference",
+                      "displayName": [
+                        {
+                          "language": "en",
+                          "text": "Type Reference"
+                        }
+                      ],
+                      "description": [
+                        {
+                          "language": "en",
+                          "text": "Reference to the part AAS (AssetKind=Type — catalog product)."
+                        }
+                      ],
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/idta/cds/TypeReference/1"
+                          }
+                        ]
+                      },
+                      "qualifiers": [
+                        {
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                              }
+                            ]
+                          },
+                          "kind": "TemplateQualifier",
+                          "type": "SMT/Cardinality",
+                          "valueType": "xs:string",
+                          "value": "One"
+                        }
+                      ],
+                      "modelType": "ReferenceElement"
+                    },
+                    {
+                      "idShort": "InstanceReference",
+                      "displayName": [
+                        {
+                          "language": "en",
+                          "text": "Instance Reference"
+                        }
+                      ],
+                      "description": [
+                        {
+                          "language": "en",
+                          "text": "Reference to the component AAS (AssetKind=Instance — as-built)."
+                        }
+                      ],
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/idta/cds/InstanceReference/1"
+                          }
+                        ]
+                      },
+                      "qualifiers": [
+                        {
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                              }
+                            ]
+                          },
+                          "kind": "TemplateQualifier",
+                          "type": "SMT/Cardinality",
+                          "valueType": "xs:string",
+                          "value": "ZeroToOne"
+                        }
+                      ],
+                      "modelType": "ReferenceElement"
+                    },
+                    {
+                      "idShort": "FrameReference",
+                      "displayName": [
+                        {
+                          "language": "en",
+                          "text": "Frame Reference"
+                        }
+                      ],
+                      "description": [
+                        {
+                          "language": "en",
+                          "text": "Reference to the FrameNode defining the part's spatial position."
+                        }
+                      ],
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/idta/cds/FrameReference/1"
+                          }
+                        ]
+                      },
+                      "qualifiers": [
+                        {
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                              }
+                            ]
+                          },
+                          "kind": "TemplateQualifier",
+                          "type": "SMT/Cardinality",
+                          "valueType": "xs:string",
+                          "value": "ZeroToOne"
+                        }
+                      ],
+                      "modelType": "ReferenceElement"
+                    },
+                    {
+                      "idShort": "FunctionRelation",
+                      "displayName": [
+                        {
+                          "language": "en",
+                          "text": "Function Relation"
+                        }
+                      ],
+                      "description": [
+                        {
+                          "language": "en",
+                          "text": "Maps a required function of the device (function symbol, ECLASS AAZ509, in its Technical Data) onto the fulfilling function symbol of the Part. first -> device function symbol; second -> Part function symbol."
+                        }
+                      ],
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/idta/cds/FunctionRelation/1"
+                          }
+                        ]
+                      },
+                      "qualifiers": [
+                        {
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                              }
+                            ]
+                          },
+                          "kind": "TemplateQualifier",
+                          "type": "SMT/Cardinality",
+                          "valueType": "xs:string",
+                          "value": "ZeroToMany"
+                        }
+                      ],
+                      "modelType": "RelationshipElement"
+                    },
+                    {
+                      "idShort": "ConnectorRelation",
+                      "displayName": [
+                        {
+                          "language": "en",
+                          "text": "Connector Relation"
+                        }
+                      ],
+                      "description": [
+                        {
+                          "language": "en",
+                          "text": "Maps a physical connection point of the device (Connector identification, ECLASS AAN337, in its Technical Data) onto the corresponding connection point of the Part. first -> device connection point; second -> Part connection point."
+                        }
+                      ],
+                      "semanticId": {
+                        "type": "ExternalReference",
+                        "keys": [
+                          {
+                            "type": "GlobalReference",
+                            "value": "https://admin-shell.io/idta/cds/ConnectorRelation/1"
+                          }
+                        ]
+                      },
+                      "qualifiers": [
+                        {
+                          "semanticId": {
+                            "type": "ExternalReference",
+                            "keys": [
+                              {
+                                "type": "GlobalReference",
+                                "value": "https://admin-shell.io/SubmodelTemplates/Cardinality/1/0"
+                              }
+                            ]
+                          },
+                          "kind": "TemplateQualifier",
+                          "type": "SMT/Cardinality",
+                          "valueType": "xs:string",
+                          "value": "ZeroToMany"
+                        }
+                      ],
+                      "modelType": "RelationshipElement"
+                    }
+                  ],
+                  "modelType": "SubmodelElementCollection"
+                }
+              ],
+              "entityType": "SelfManagedEntity",
+              "globalAssetId": "https://example.com/ids/asset/Connection",
+              "modelType": "Entity"
+            }
+          ],
+          "modelType": "SubmodelElementCollection"
+        }
+      ],
+      "modelType": "Submodel"
+    }
+  ],
+  "conceptDescriptions": [
+    {
+      "idShort": "LifecyclePhase",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Lifecycle phase of the Schematic submodel"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Current phase of the engineering project lifecycle in which this Schematic submodel was created or applies. Value shall be one of the entries in the valueList."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/LifecyclePhase/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Lifecycle phase of the Schematic submodel"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Current phase of the engineering project lifecycle in which this Schematic submodel was created or applies. Value shall be one of the entries in the valueList."
+              }
+            ],
+            "valueList": {
+              "valueReferencePairs": [
+                {
+                  "value": "Concept",
+                  "valueId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/LifecyclePhase/Concept/1"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": "DetailEngineering",
+                  "valueId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/LifecyclePhase/DetailEngineering/1"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": "Procurement",
+                  "valueId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/LifecyclePhase/Procurement/1"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": "Installation",
+                  "valueId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/LifecyclePhase/Installation/1"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": "Commissioning",
+                  "valueId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/LifecyclePhase/Commissioning/1"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": "Operation",
+                  "valueId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/LifecyclePhase/Operation/1"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": "Maintenance",
+                  "valueId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/LifecyclePhase/Maintenance/1"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": "Decommissioning",
+                  "valueId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/LifecyclePhase/Decommissioning/1"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "Status",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Engineering status of the Schematic submodel"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Current status of the engineering information in this Schematic submodel. Value shall be one of the entries in the valueList."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/Status/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Engineering status of the Schematic submodel"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Current status of the engineering information in this Schematic submodel. Value shall be one of the entries in the valueList."
+              }
+            ],
+            "valueList": {
+              "valueReferencePairs": [
+                {
+                  "value": "InPreparation",
+                  "valueId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/Status/InPreparation/1"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": "Released",
+                  "valueId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/Status/Released/1"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": "UnderRevision",
+                  "valueId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/Status/UnderRevision/1"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": "Obsolete",
+                  "valueId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/Status/Obsolete/1"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "LevelOfDetail",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Connection level of detail"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Identifies the connection concept and governs the resolution depth of Endpoint.DeviceConnectorRef. Value shall be one of the entries in the valueList."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/LevelOfDetail/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Connection level of detail"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Identifies the connection concept and governs the resolution depth of Endpoint.DeviceConnectorRef. Value shall be one of the entries in the valueList."
+              }
+            ],
+            "valueList": {
+              "valueReferencePairs": [
+                {
+                  "value": "0",
+                  "valueId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/LevelOfDetail/0/1"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": "1",
+                  "valueId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/LevelOfDetail/1/1"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": "2",
+                  "valueId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://admin-shell.io/idta/cds/LevelOfDetail/2/1"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "AutomationEngineeringSchematic",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Schematic"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Submodel template for engineering relationship information: device topology and electrical/hydraulic/pneumatic connections. Specification: IDTA-02037-1-0."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/AutomationEngineeringSchematic/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Schematic"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Submodel template for engineering relationship information: device topology and electrical/hydraulic/pneumatic connections. Specification: IDTA-02037-1-0."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "GeneralInformation",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "General Information"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Context metadata: project name, lifecycle phase, authoring tool."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/GeneralInformation/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "General Information"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Context metadata: project name, lifecycle phase, authoring tool."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "Name",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Name"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Name or designation of the engineering project, system, or installation."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/Name/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Name"
+              }
+            ],
+            "dataType": "STRING_TRANSLATABLE",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Name or designation of the engineering project, system, or installation."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "LastModifiedBy",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Last Modified By"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Person, organisation, or system that last modified this submodel."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/LastModifiedBy/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Last Modified By"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Person, organisation, or system that last modified this submodel."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "CorrespondingContact",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Corresponding Contact"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Reference to a ContactInformation SMC (IDTA 02002) in the parent AAS."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/CorrespondingContact/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Corresponding Contact"
+              }
+            ],
+            "dataType": "IRI",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Reference to a ContactInformation SMC (IDTA 02002) in the parent AAS."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "Description",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Description"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Textual description: scope, purpose, or special considerations."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/Description/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Description"
+              }
+            ],
+            "dataType": "STRING_TRANSLATABLE",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Textual description: scope, purpose, or special considerations."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "AuthoringToolName",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Authoring Tool Name"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Name of the engineering tool that created this information."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/AuthoringToolName/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Authoring Tool Name"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Name of the engineering tool that created this information."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "AuthoringToolVersion",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Authoring Tool Version"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Version number of the authoring tool."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/AuthoringToolVersion/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Authoring Tool Version"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Version number of the authoring tool."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "AuthoringToolManufacturer",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Authoring Tool Manufacturer"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Manufacturer of the authoring tool."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/AuthoringToolManufacturer/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Authoring Tool Manufacturer"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Manufacturer of the authoring tool."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "Devices",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Devices"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Collection of devices represented as SelfManagedEntity elements."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/Devices/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Devices"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Collection of devices represented as SelfManagedEntity elements."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "Device",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Device 00"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "SelfManagedEntity. globalAssetId references a distributed AAS with Technical Data (IDTA 02003)."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/Device/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Device 00"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "SelfManagedEntity. globalAssetId references a distributed AAS with Technical Data (IDTA 02003)."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "ReferenceDesignation",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Reference Designation"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Reference designation for the device. Identifier is the composed string; DesignationSystem names the system and provides aspect links."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/ReferenceDesignation/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Reference Designation"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Reference designation for the device. Identifier is the composed string; DesignationSystem names the system and provides aspect links."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "ReferenceDesignationIdentifier",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Identifier"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Composed designation string, e.g. -MA2 (product) or =FK1+OK1 (combined)."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/ReferenceDesignationIdentifier/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Identifier"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Composed designation string, e.g. -MA2 (product) or =FK1+OK1 (combined)."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "IEC81346DesignationSystem",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Designation System"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "IEC 81346 designation system. System is fixed to IEC81346; aspect Refs link to IDTA 02011-1 nodes."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/IEC81346DesignationSystem/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Designation System"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "IEC 81346 designation system. System is fixed to IEC81346; aspect Refs link to IDTA 02011-1 nodes."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "DesignationSystemName",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "System"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Fixed value: IEC81346."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/DesignationSystemName/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "System"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Fixed value: IEC81346."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "FunctionAspect",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Function Aspect"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Function aspect leaf node (=) in the IEC 81346 hierarchy (IDTA 02011-1)."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/FunctionAspect/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Function Aspect"
+              }
+            ],
+            "dataType": "IRI",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Function aspect leaf node (=) in the IEC 81346 hierarchy (IDTA 02011-1)."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "ProductAspect",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Product Aspect"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Product aspect leaf node (-) in the IEC 81346 hierarchy (IDTA 02011-1)."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/ProductAspect/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Product Aspect"
+              }
+            ],
+            "dataType": "IRI",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Product aspect leaf node (-) in the IEC 81346 hierarchy (IDTA 02011-1)."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "LocationAspect",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Location Aspect"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Location aspect leaf node (+) in the IEC 81346 hierarchy (IDTA 02011-1)."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/LocationAspect/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Location Aspect"
+              }
+            ],
+            "dataType": "IRI",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Location aspect leaf node (+) in the IEC 81346 hierarchy (IDTA 02011-1)."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "TypeAspect",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Type Aspect"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Type aspect leaf node in the IEC 81346 hierarchy (IDTA 02011-1)."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/TypeAspect/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Type Aspect"
+              }
+            ],
+            "dataType": "IRI",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Type aspect leaf node in the IEC 81346 hierarchy (IDTA 02011-1)."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "OtherAspect",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Other Aspect"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Additional aspect leaf node not covered by the named aspects above."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/OtherAspect/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Other Aspect"
+              }
+            ],
+            "dataType": "IRI",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Additional aspect leaf node not covered by the named aspects above."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "FulfilledBy",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Fulfilled By"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "References linking the device to fulfilling part(s) and component(s) AAS."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/FulfilledBy/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Fulfilled By"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "References linking the device to fulfilling part(s) and component(s) AAS."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "TypeReference",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Type Reference"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Reference to the part AAS (AssetKind=Type — catalog product)."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/TypeReference/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Type Reference"
+              }
+            ],
+            "dataType": "IRI",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Reference to the part AAS (AssetKind=Type — catalog product)."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "InstanceReference",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Instance Reference"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Reference to the component AAS (AssetKind=Instance — as-built)."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/InstanceReference/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Instance Reference"
+              }
+            ],
+            "dataType": "IRI",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Reference to the component AAS (AssetKind=Instance — as-built)."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "FrameReference",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Frame Reference"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Reference to the FrameNode defining the part's spatial position."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/FrameReference/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Frame Reference"
+              }
+            ],
+            "dataType": "IRI",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Reference to the FrameNode defining the part's spatial position."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "FunctionRelation",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Function Relation"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Maps a required function of the device (function symbol, ECLASS AAZ509, in its Technical Data) onto the fulfilling function symbol of the Part. first -> device function symbol; second -> Part function symbol."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/FunctionRelation/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Function Relation"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Maps a required function of the device (function symbol, ECLASS AAZ509, in its Technical Data) onto the fulfilling function symbol of the Part. first -> device function symbol; second -> Part function symbol."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "ConnectorRelation",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Connector Relation"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Maps a physical connection point of the device (Connector identification, ECLASS AAN337, in its Technical Data) onto the corresponding connection point of the Part. first -> device connection point; second -> Part connection point."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/ConnectorRelation/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Connector Relation"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Maps a physical connection point of the device (Connector identification, ECLASS AAN337, in its Technical Data) onto the corresponding connection point of the Part. first -> device connection point; second -> Part connection point."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "Connections",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Connections"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Collection of connections. LevelOfDetail governs endpoint resolution depth."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/Connections/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Connections"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Collection of connections. LevelOfDetail governs endpoint resolution depth."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "Connection",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Connection 00"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "SelfManagedEntity. globalAssetId references a distributed AAS for connection media specifications."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/Connection/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Connection 00"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "SelfManagedEntity. globalAssetId references a distributed AAS for connection media specifications."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "Endpoint",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Endpoint 00"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "One endpoint of a Connection. DeviceRef identifies the device; DeviceConnectorRef identifies the device terminal; MediaConnectorRef identifies the connection medium's endpoint at this junction."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/Endpoint/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Endpoint 00"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "One endpoint of a Connection. DeviceRef identifies the device; DeviceConnectorRef identifies the device terminal; MediaConnectorRef identifies the connection medium's endpoint at this junction."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "isCaseOf": [
+        {
+          "type": "ExternalReference",
+          "keys": [
+            {
+              "type": "GlobalReference",
+              "value": "0173-1#02-AAQ672#014"
+            }
+          ]
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "DeviceRef",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Device Ref"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Reference to the Device entity in the Devices collection owning this endpoint."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/DeviceRef/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Device Ref"
+              }
+            ],
+            "dataType": "IRI",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Reference to the Device entity in the Devices collection owning this endpoint."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "isCaseOf": [
+        {
+          "type": "ExternalReference",
+          "keys": [
+            {
+              "type": "GlobalReference",
+              "value": "0173-1#02-AAO301#006"
+            }
+          ]
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "DeviceConnectorRef",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Device Connector Ref"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Reference to the terminal or connector on the target device's Technical Data. Absent at LevelOfDetail=0."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/DeviceConnectorRef/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Device Connector Ref"
+              }
+            ],
+            "dataType": "IRI",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Reference to the terminal or connector on the target device's Technical Data. Absent at LevelOfDetail=0."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "isCaseOf": [
+        {
+          "type": "ExternalReference",
+          "keys": [
+            {
+              "type": "GlobalReference",
+              "value": "0173-1#02-AAN337#003"
+            }
+          ]
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "MediaConnectorRef",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Media Connector Ref"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Reference to the wire endpoint SMC in the connection medium's Technical Data that physically connects at this junction. Absent at LevelOfDetail=0."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/MediaConnectorRef/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Media Connector Ref"
+              }
+            ],
+            "dataType": "IRI",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Reference to the wire endpoint SMC in the connection medium's Technical Data that physically connects at this junction. Absent at LevelOfDetail=0."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "ConnectionIdentifier",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Identifier"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Wire label as assigned by the authoring tool."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/ConnectionIdentifier/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Identifier"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Wire label as assigned by the authoring tool."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "TypeOfConnection",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Type Of Connection"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Type of connection medium. Free string until experimental validation confirms useful types; common values: SingleWire, BusBar, FibreOptic, Hydraulic, Pneumatic, Data."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/TypeOfConnection/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Type Of Connection"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Type of connection medium. Free string until experimental validation confirms useful types; common values: SingleWire, BusBar, FibreOptic, Hydraulic, Pneumatic, Data."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "LegacyDesignationSystem",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Legacy designation system"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Concrete DesignationSystem subtype for flat/unstructured legacy identifiers. System is fixed to Legacy; no aspect references."
+        }
+      ],
+      "id": "https://admin-shell.io/idta/cds/LegacyDesignationSystem/1",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Legacy designation system"
+              }
+            ],
+            "dataType": "STRING",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Concrete DesignationSystem subtype for flat/unstructured legacy identifiers. System is fixed to Legacy; no aspect references."
+              }
+            ],
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    }
+  ]
+}
